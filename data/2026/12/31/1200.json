@@ -1,0 +1,272 @@
+[
+  {
+    "currency_code": "USD",
+    "unit": 1,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 4.1720,
+      "selling_rate": 4.1760,
+      "middle_rate": 4.1740
+    }
+  },
+  {
+    "currency_code": "EUR",
+    "unit": 1,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 4.4186,
+      "selling_rate": 4.4236,
+      "middle_rate": 4.4211
+    }
+  },
+  {
+    "currency_code": "JPY",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 2.5696,
+      "selling_rate": 2.5722,
+      "middle_rate": 2.5709
+    }
+  },
+  {
+    "currency_code": "GBP",
+    "unit": 1,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 5.2964,
+      "selling_rate": 5.3027,
+      "middle_rate": 5.2995
+    }
+  },
+  {
+    "currency_code": "SGD",
+    "unit": 1,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 3.2053,
+      "selling_rate": 3.2086,
+      "middle_rate": 3.2069
+    }
+  },
+  {
+    "currency_code": "AUD",
+    "unit": 1,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 2.7072,
+      "selling_rate": 2.7106,
+      "middle_rate": 2.7089
+    }
+  },
+  {
+    "currency_code": "CAD",
+    "unit": 1,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 2.8936,
+      "selling_rate": 2.8972,
+      "middle_rate": 2.8954
+    }
+  },
+  {
+    "currency_code": "CNY",
+    "unit": 1,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 0.6260,
+      "selling_rate": 0.6267,
+      "middle_rate": 0.6263
+    }
+  },
+  {
+    "currency_code": "CHF",
+    "unit": 1,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 4.7954,
+      "selling_rate": 4.8017,
+      "middle_rate": 4.7985
+    }
+  },
+  {
+    "currency_code": "THB",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 12.2777,
+      "selling_rate": 12.2968,
+      "middle_rate": 12.2873
+    }
+  },
+  {
+    "currency_code": "IDR",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 0.0226,
+      "selling_rate": 0.0226,
+      "middle_rate": 0.0226
+    }
+  },
+  {
+    "currency_code": "VND",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 0.0160,
+      "selling_rate": 0.0161,
+      "middle_rate": 0.0161
+    }
+  },
+  {
+    "currency_code": "KHR",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 0.1014,
+      "selling_rate": 0.1027,
+      "middle_rate": 0.1020
+    }
+  },
+  {
+    "currency_code": "MMK",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 0.1993,
+      "selling_rate": 0.1995,
+      "middle_rate": 0.1994
+    }
+  },
+  {
+    "currency_code": "PHP",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 6.4908,
+      "selling_rate": 6.5073,
+      "middle_rate": 6.4990
+    }
+  },
+  {
+    "currency_code": "BND",
+    "unit": 1,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 3.2053,
+      "selling_rate": 3.2086,
+      "middle_rate": 3.2069
+    }
+  },
+  {
+    "currency_code": "KRW",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 0.3138,
+      "selling_rate": 0.3142,
+      "middle_rate": 0.3140
+    }
+  },
+  {
+    "currency_code": "HKD",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 53.1966,
+      "selling_rate": 53.2517,
+      "middle_rate": 53.2242
+    }
+  },
+  {
+    "currency_code": "TWD",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 12.6031,
+      "selling_rate": 12.6266,
+      "middle_rate": 12.6149
+    }
+  },
+  {
+    "currency_code": "INR",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 4.4459,
+      "selling_rate": 4.4506,
+      "middle_rate": 4.4482
+    }
+  },
+  {
+    "currency_code": "PKR",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 1.5046,
+      "selling_rate": 1.5188,
+      "middle_rate": 1.5117
+    }
+  },
+  {
+    "currency_code": "NPR",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 2.7787,
+      "selling_rate": 2.7816,
+      "middle_rate": 2.7802
+    }
+  },
+  {
+    "currency_code": "SAR",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 111.1348,
+      "selling_rate": 111.2562,
+      "middle_rate": 111.1955
+    }
+  },
+  {
+    "currency_code": "AED",
+    "unit": 100,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 113.5918,
+      "selling_rate": 113.7069,
+      "middle_rate": 113.6494
+    }
+  },
+  {
+    "currency_code": "EGP",
+    "unit": 1,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 0.0781,
+      "selling_rate": 0.0783,
+      "middle_rate": 0.0782
+    }
+  },
+  {
+    "currency_code": "NZD",
+    "unit": 1,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": 2.2291,
+      "selling_rate": 2.2329,
+      "middle_rate": 2.2310
+    }
+  },
+  {
+    "currency_code": "SDR",
+    "unit": 1,
+    "rate": {
+      "date": "2026-12-31",
+      "buying_rate": null,
+      "selling_rate": null,
+      "middle_rate": 5.5313
+    }
+  }
+]
